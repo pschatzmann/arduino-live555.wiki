@@ -1,6 +1,6 @@
 ### Example Streaming Sketch
 
-We use the RTSPSimpleClient class to receive the mp3 data and we decode and play the audio data with the help of the AudioTools project.  
+We use the RTSPSimpleClient class to receive the mp3 data and we decode and play the audio data with the help of the [AudioTools](https://github.com/pschatzmann/arduino-audio-tools) project.  
 
 ```
 #include "AudioTools.h"  // https://github.com/pschatzmann/arduino-audio-tools
